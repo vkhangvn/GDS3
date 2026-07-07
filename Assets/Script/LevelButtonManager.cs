@@ -21,6 +21,9 @@ public class LevelButtonManager : MonoBehaviour
     public GameObject tutorial2_2;
     public GameObject tutorial2_3;
 
+    public GameObject level2Unlocked;
+    public GameObject level2locked;
+
     public Toggle toggle;
     // Start is called before the first frame update
     public void Level1Start()
@@ -104,10 +107,14 @@ public class LevelButtonManager : MonoBehaviour
         tutorial2_2.SetActive(false);
         tutorial2_3.SetActive(false);
         level1Screen.SetActive(true);
+        level2Screen.SetActive(true);
+        level2locked.SetActive(true);
         if (WaterManager.level1Completed)
         {
-            level2Screen.SetActive(true);
+            level2Unlocked.SetActive(true);
+            level2locked.SetActive(false);
         }
+
     }
 
 

@@ -5514,8 +5514,8 @@ GameObject:
   m_Component:
   - component: {fileID: 486451729}
   - component: {fileID: 486451728}
-  - component: {fileID: 486451730}
   - component: {fileID: 486451731}
+  - component: {fileID: 486451732}
   m_Layer: 0
   m_Name: Wall 5
   m_TagString: Wall
@@ -5590,21 +5590,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1872671419}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &486451730
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 486451726}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5b94d96fb7a8bcf49a71be3f606f9481, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  breakSound: {fileID: 744536059}
-  brokenGlass: {fileID: 0}
-  glass: {fileID: 0}
 --- !u!60 &486451731
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -5654,6 +5639,21 @@ PolygonCollider2D:
       - {x: 0.35495472, y: -0.51475894}
       - {x: 0.49697822, y: 0.4926206}
   m_UseDelaunayMesh: 0
+--- !u!114 &486451732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 486451726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 430f1963bd9a657478cb75eb8446e369, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  brokenWine: {fileID: 523136857}
+  winesprite: {fileID: 533150591}
+  breakSound: {fileID: 744536059}
 --- !u!1 &494024387
 GameObject:
   m_ObjectHideFlags: 0
@@ -14989,7 +14989,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!82 &1184838905
 AudioSource:
   m_ObjectHideFlags: 0
@@ -19304,7 +19304,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_Sprite: {fileID: 21300000, guid: cf1de08290c01814fa6f060acc144d1a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0.3764706}
   m_FlipX: 0
@@ -19869,7 +19869,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: ffb4d45b700ea05448f81641cfd60a26, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: 826eacfdb0cb666488aac31c3605ea9b, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -19925,7 +19925,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 9a9758f5202832e4c8932ca98ba70576, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: e1581d06812ede649a1a37db93ef685e, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -19979,7 +19979,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 5c5aa79a8dd5ff8489e66edab40d01e8, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: e1581d06812ede649a1a37db93ef685e, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20033,7 +20033,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: a4d918309f57ca44e888f96b52eaac65, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: 826eacfdb0cb666488aac31c3605ea9b, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20087,7 +20087,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 6348051f528dd4443af18c22711f1619, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: 826eacfdb0cb666488aac31c3605ea9b, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20141,7 +20141,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 13a7fd0d63f495749b67f1b3218a1e95, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: 826eacfdb0cb666488aac31c3605ea9b, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20249,7 +20249,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: f3fdc410c6819a74cb64ac13b82ab32c, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: c7638edddc7406748b130f8b8eebb5fa, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20303,7 +20303,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 43b424730ae3a264a80cd8c689b35dfc, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: c7638edddc7406748b130f8b8eebb5fa, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20357,7 +20357,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 3f1821e69c470824ab5ea50921d9e138, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: c7638edddc7406748b130f8b8eebb5fa, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20380,7 +20380,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nodeRect:
     serializedVersion: 2
-    x: 376
+    x: 377.2195
     y: 416
     width: 148.78046
     height: 40
@@ -20411,7 +20411,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: d8c47938c298b684daf3ffd8cb4b43d0, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: c7638edddc7406748b130f8b8eebb5fa, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20465,7 +20465,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: 2e29568a339a8674dbaa70be830b03ad, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: c7638edddc7406748b130f8b8eebb5fa, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20519,7 +20519,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: e7c61df5a81988f46b4cfd6df44bb7db, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: e1581d06812ede649a1a37db93ef685e, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0
@@ -20573,7 +20573,7 @@ MonoBehaviour:
   description: 
   character: {fileID: 0}
   portrait: {fileID: 0}
-  voiceOverClip: {fileID: 8300000, guid: fb810d87ae89c644a9448a7ebda04cd0, type: 3}
+  voiceOverClip: {fileID: 8300000, guid: e1581d06812ede649a1a37db93ef685e, type: 3}
   showAlways: 0
   showCount: 1
   extendPrevious: 0

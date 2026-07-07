@@ -14910,6 +14910,8 @@ MonoBehaviour:
   tutorial2_1: {fileID: 1966303410}
   tutorial2_2: {fileID: 1450412550}
   tutorial2_3: {fileID: 221877576}
+  level2Unlocked: {fileID: 1931805386}
+  level2locked: {fileID: 1323977767}
   toggle: {fileID: 105484393}
 --- !u!1 &2054117896
 GameObject:
